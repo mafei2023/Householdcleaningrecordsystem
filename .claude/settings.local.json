@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir -p \"D:\\\\GiteeProject\\\\Householdcleaningrecordsystem\\\\backend\\\\HouseholdCleaning.Api\\\\Controllers\")",
+      "Bash(mkdir -p \"D:\\\\GiteeProject\\\\Householdcleaningrecordsystem\\\\backend\\\\HouseholdCleaning.Api\\\\Models\\\\Entity\")",
+      "Bash(mkdir -p \"D:\\\\GiteeProject\\\\Householdcleaningrecordsystem\\\\backend\\\\HouseholdCleaning.Api\\\\Models\\\\Dto\")",
+      "Bash(mkdir -p \"D:\\\\GiteeProject\\\\Householdcleaningrecordsystem\\\\backend\\\\HouseholdCleaning.Api\\\\Models\\\\Enum\")",
+      "Bash(mkdir -p \"D:\\\\GiteeProject\\\\Householdcleaningrecordsystem\\\\backend\\\\HouseholdCleaning.Api\\\\Services\")",
+      "Bash(mkdir -p \"D:\\\\GiteeProject\\\\Householdcleaningrecordsystem\\\\frontend\\\\src\\\\api\")",
+      "Bash(mkdir -p \"D:\\\\GiteeProject\\\\Householdcleaningrecordsystem\\\\frontend\\\\src\\\\components\\\\mobile\")",
+      "Bash(mkdir -p \"D:\\\\GiteeProject\\\\Householdcleaningrecordsystem\\\\frontend\\\\src\\\\components\\\\pc\")",
+      "Bash(mkdir -p \"D:\\\\GiteeProject\\\\Householdcleaningrecordsystem\\\\frontend\\\\src\\\\views\\\\m\")",
+      "Bash(mkdir -p \"D:\\\\GiteeProject\\\\Householdcleaningrecordsystem\\\\frontend\\\\src\\\\views\\\\pc\")",
+      "Bash(dotnet new *)",
+      "Bash(dotnet sln *)"
+    ]
+  }
+}

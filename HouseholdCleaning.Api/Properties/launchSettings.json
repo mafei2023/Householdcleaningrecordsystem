@@ -1,0 +1,12 @@
+{
+  "profiles": {
+    "HouseholdCleaning.Api": {
+      "commandName": "Project",
+      "launchBrowser": true,
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development"
+      },
+      "applicationUrl": "https://localhost:6231;http://localhost:6232"
+    }
+  }
+}
